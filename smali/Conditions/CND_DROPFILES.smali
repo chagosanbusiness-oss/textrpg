@@ -1,0 +1,50 @@
+.class public LConditions/CND_DROPFILES;
+.super LConditions/CCnd;
+.source "CND_DROPFILES.java"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 28
+    invoke-direct {p0}, LConditions/CCnd;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public eva1(LRunLoop/CRun;LObjects/CObject;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0
+        }
+        names = {
+            "rhPtr",
+            "hoPtr"
+        }
+    .end annotation
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public eva2(LRunLoop/CRun;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "rhPtr"
+        }
+    .end annotation
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
